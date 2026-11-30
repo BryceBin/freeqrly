@@ -35,6 +35,20 @@ export async function onRequest(context) {
   if (context.request.method !== "POST") {
     return new Response("method not allowed", { status: 405 });
   }
+  // 2026-11-30: drop beacons from Cloudflare's own AI Search crawler.
+  // It executes page JS, so every crawled page fired a page_view and
+  // inflated the dashboard (~350/day since 2026-11-26). The UA is only
+  // visible here at ingest — Analytics Engine never stores it — so the
+  // filter has to live in this handler. Reply identically to a recorded
+  // event so the crawler sees no difference. Historical crawler beacons
+  // already written (2026-11-26~30) cannot be separated out.
+  const ua = context.request.headers.get("user-agent") || "";
+  if (ua.toLowerCase().includes("cloudflare-ai-search-external")) {
+    return new Response("ok", {
+      status: 200,
+      headers: { "Content-Type": "text/plain" },
+    });
+  }
   try {
     const body = await context.request.json();
     const event = clean(body.event, 32);
