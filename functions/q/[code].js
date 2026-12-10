@@ -54,6 +54,26 @@ export async function onRequest(context) {
               });
             } catch (err) { /* ignore */ }
           }
+          // pvuv: code_scan server event. Needs the PVUV_INGEST_TOKEN Pages
+          // secret; fail-open when absent (e.g. local dev). Never blocks the
+          // redirect; never throws. visitor_id reuses pvuv's own _pv_id cookie
+          // when the scanner's browser already has one (same domain).
+          if (env.PVUV_INGEST_TOKEN) {
+            try {
+              const m = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)_pv_id=([^;]+)/);
+              let visitorId = "";
+              try { visitorId = m ? decodeURIComponent(m[1]) : ""; } catch { visitorId = m ? m[1] : ""; }
+              const rid = new Uint8Array(16); crypto.getRandomValues(rid);
+              const eid = "cs_" + Array.from(rid, (x) => x.toString(16).padStart(2, "0")).join("");
+              const pvBody = { name: "code_scan", props: { type: row.type || "url", country, device }, id: eid };
+              if (visitorId) pvBody.visitor_id = visitorId;
+              await fetch("https://in.pvuv.ai/v1/sites/ZjFeCENc/events", {
+                method: "POST",
+                headers: { Authorization: "Bearer " + env.PVUV_INGEST_TOKEN, "Content-Type": "application/json" },
+                body: JSON.stringify(pvBody),
+              }).catch(() => {});
+            } catch (err) { /* ignore */ }
+          }
         } catch (err) { /* ignore */ }
       })();
       context.waitUntil(p);
