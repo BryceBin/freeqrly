@@ -170,6 +170,7 @@
   function fqBrowser(){ const u=navigator.userAgent||""; if(/Edg\//.test(u)) return "edge"; if(/Chrome\//.test(u)) return "chrome"; if(/Firefox\//.test(u)) return "firefox"; if(/Safari\//.test(u)) return "safari"; return "other"; }
   function scnTrack(event, props){
     try{
+      try{ if(window.pvuv && event!=="page_view") window.pvuv("event", event, Object.assign({lang:document.documentElement.lang||"en"}, props||{})); }catch(e){}
       const body = JSON.stringify(Object.assign({event:event, lang:document.documentElement.lang||"en", sid:fqSid(), ref:fqRef(), blang:(navigator.language||"").slice(0,8), device:fqDevice(), browser:fqBrowser()}, props||{}));
       if(navigator.sendBeacon){ navigator.sendBeacon("/api/track", new Blob([body],{type:"application/json"})); }
       else{ fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:body,keepalive:true}).catch(function(){}); }

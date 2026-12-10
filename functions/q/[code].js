@@ -42,6 +42,18 @@ export async function onRequest(context) {
           await env.DB.prepare(
             `INSERT OR IGNORE INTO scan_fingerprints (code, date, fingerprint) VALUES (?, ?, ?)`
           ).bind(code, date, fp).run();
+          // AE: code_scan — same bot gate + failure isolation as the D1 writes
+          // above. Field map per functions/api/track.js: blob1=type, blob6=device,
+          // blob8=country. No code value recorded (per-code counts stay in D1).
+          if (env.ANALYTICS) {
+            try {
+              env.ANALYTICS.writeDataPoint({
+                indexes: ["code_scan"],
+                blobs: [row.type || "url", "", "", "", "", device, "", country],
+                doubles: [1],
+              });
+            } catch (err) { /* ignore */ }
+          }
         } catch (err) { /* ignore */ }
       })();
       context.waitUntil(p);

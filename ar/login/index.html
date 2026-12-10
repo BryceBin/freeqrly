@@ -298,6 +298,7 @@ fetch('/api/auth/config').then(r => r.ok ? r.json() : null).then(cfg => {
    or passwords). Same /api/track endpoint as the generator. */
 function trk(event, props){
   try{
+    try{ if(window.pvuv && event!=="page_view") window.pvuv("event", event, Object.assign({lang:document.documentElement.lang||"en"}, props||{})); }catch(e){}
     let sid=""; try{ sid=sessionStorage.getItem("fq_sid")||""; if(!sid){ const a=new Uint8Array(8); crypto.getRandomValues(a); sid=Array.from(a,x=>x.toString(16).padStart(2,"0")).join(""); sessionStorage.setItem("fq_sid",sid); } }catch(e){ sid=""; }
     const ref=(()=>{ try{ const r=document.referrer; if(!r) return "direct"; const h=new URL(r).hostname; if(/(^|\.)google\./.test(h)) return "google"; if(/(^|\.)baidu\.com$/.test(h)) return "baidu"; if(/(^|\.)bing\.com$/.test(h)) return "bing"; if(/(^|\.)(chatgpt|openai)\.com$/.test(h)||/(^|\.)perplexity\.ai$/.test(h)||/(^|\.)claude\.ai$/.test(h)) return "ai"; return "other"; }catch(e){ return "other"; } })();
     const ua=navigator.userAgent||"";

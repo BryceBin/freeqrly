@@ -24,6 +24,7 @@ const ALLOWED = new Set([
   "scan_decode",      // {method:camera|upload}
   "auth_click",       // {type:login|register|oauth_google|oauth_github}
   "code_create",      // {type:qr type}
+  "copy_link",        // {what:dynamic_url}
   "dashboard_view",   // {}
   "dashboard_action", // {type:stats_view|code_edit|code_delete|token_create|token_revoke|checkout|cancel|code_download}
 ]);

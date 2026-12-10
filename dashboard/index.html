@@ -356,6 +356,7 @@ function dashTrack(event, props){
     const device=/Mobi|Android|iPhone|iPad/i.test(ua) ? "mobile" : "desktop";
     const browser=/Edg\//.test(ua) ? "edge" : /Chrome\//.test(ua) ? "chrome" : /Firefox\//.test(ua) ? "firefox" : /Safari\//.test(ua) ? "safari" : "other";
     const body=JSON.stringify(Object.assign({event:event, lang:LANG, sid:sid, ref:ref, blang:(navigator.language||"").slice(0,8), device:device, browser:browser}, props||{}));
+    try{ if(window.pvuv && event!=="page_view") window.pvuv("event", event, Object.assign({lang:LANG}, props||{})); }catch(e){}
     if(navigator.sendBeacon){ navigator.sendBeacon("/api/track", new Blob([body],{type:"application/json"})); }
     else{ fetch("/api/track",{method:"POST",headers:{"Content-Type":"application/json"},body:body,keepalive:true}).catch(()=>{}); }
   }catch(e){}

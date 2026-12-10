@@ -971,8 +971,12 @@ function fqRef(){ try{
 }catch(e){ return "other"; } }
 function fqDevice(){ return /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent||"") ? "mobile" : "desktop"; }
 function fqBrowser(){ const u=navigator.userAgent||""; if(/Edg\//.test(u)) return "edge"; if(/Chrome\//.test(u)) return "chrome"; if(/Firefox\//.test(u)) return "firefox"; if(/Safari\//.test(u)) return "safari"; return "other"; }
+function pvEvent(name, props){
+  try{ if(name !== "page_view" && window.pvuv) window.pvuv("event", name, Object.assign({lang: lang}, props || {})); }catch(e){}
+}
 function track(event, props){
   try{
+    pvEvent(event, props);
     const body = JSON.stringify(Object.assign({event:event, lang:lang, sid:fqSid(), ref:fqRef(), blang:(navigator.language||"").slice(0,8), device:fqDevice(), browser:fqBrowser()}, props||{}));
     if(navigator.sendBeacon){
       navigator.sendBeacon("/api/track", new Blob([body], {type:"application/json"}));
@@ -1625,6 +1629,7 @@ function restoreDraft(){
       track("code_create",{type:cur});
       const res = $("dynResult"); if(res) res.hidden = false;
       const link = $("dynShortUrl"); if(link){ link.href = d.shortUrl; link.textContent = d.shortUrl.replace(/^https?:\/\//, ''); }
+      const cp = $("dynCopyUrl"); if(cp){ cp.onclick = async ()=>{ try{ await navigator.clipboard.writeText(dynamicShortUrl); }catch(e){} track("copy_link",{what:"dynamic_url"}); }; }
       // New code: show Dashboard + Manage links (session-owned, no EditKey).
       const dashLink = $("dynDashLink");
       if(dashLink) dashLink.hidden = false;
