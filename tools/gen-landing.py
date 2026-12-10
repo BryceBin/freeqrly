@@ -1046,6 +1046,8 @@ def build(p):
 <script type="application/ld+json">
 {howto_json(p)}
 </script>
+<!-- pvuv site analytics -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="ZjFeCENc" data-api="https://in.pvuv.ai"></script>
 </head>
 <body data-lp="{p["slug"]}" data-type="{p["dtype"]}"{mode_attr}>
 <div class="wrap">

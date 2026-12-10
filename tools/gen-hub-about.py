@@ -90,6 +90,8 @@ hub = f'''<!DOCTYPE html>
 <script type="application/ld+json">
 {{"@context":"https://schema.org","@type":"CollectionPage","name":"Field Notes — QR Code Guides & Tips","description":"Practical QR code guides from FreeQrly.","url":"https://freeqrly.com/blog/"}}
 </script>
+<!-- pvuv site analytics -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="ZjFeCENc" data-api="https://in.pvuv.ai"></script>
 </head>
 <body>
 <div class="wrap">
@@ -157,6 +159,8 @@ about = f'''<!DOCTYPE html>
  {{"@type":"Question","name":"What languages does FreeQrly support?","acceptedAnswer":{{"@type":"Answer","text":"Ten: English, Chinese, Spanish, Hindi, Arabic (with right-to-left layout), Portuguese, French, Russian, German, and Japanese."}}}}
 ]}}
 </script>
+<!-- pvuv site analytics -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="ZjFeCENc" data-api="https://in.pvuv.ai"></script>
 </head>
 <body>
 <div class="wrap">

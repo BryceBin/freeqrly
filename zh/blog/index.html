@@ -23,7 +23,7 @@
 <meta property="og:url" content="https://freeqrly.com/zh/blog/">
 <meta property="og:image" content="https://freeqrly.com/og.png">
 <link rel="icon" type="image/png" href="/assets/img/favicon-scanner.png">
-<link rel="stylesheet" href="/assets/css/main.css?v=d2359059">
+<link rel="stylesheet" href="/assets/css/main.css">
 <style>
 .hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px 0}
 .hub-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;text-decoration:none;color:inherit;display:block;transition:transform .15s ease, box-shadow .15s ease}
@@ -41,69 +41,27 @@
   "description": "来自 FreeQrly 的实用二维码指南。",
   "url": "https://freeqrly.com/zh/blog/"
 }</script>
-<link rel="stylesheet" href="/assets/css/site-header.css?v=892bba49">
-<link rel="stylesheet" href="/assets/css/acct-menu.css?v=6d15df1b">
+<!-- pvuv site analytics -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="ZjFeCENc" data-api="https://in.pvuv.ai"></script>
 </head>
 <body>
 <div class="wrap">
-<div id="siteHeader"></div>
-<script src="/assets/js/site-header.js?v=7a4cf51f"></script>
-<script src="/assets/js/acct-menu.js?v=ed669f41"></script>
-<script src="/assets/js/subpage-header.js?v=17f09708"></script>
+<header class="top">
+    <div class="brand"><a href="/zh/" style="color:inherit;text-decoration:none">Free<em>Qrly</em></a></div>
+    <nav class="tnav">
+      <a href="/zh/#studio">首页</a><a href="/zh/blog/">实战笔记</a><a href="/zh/about/">关于</a>
+    </nav>
+    <div class="topbtns">
+      <button class="tbtn" id="themeBtn" aria-label="theme">&#9681;</button>
+    </div>
+  </header>
+  <div class="topline"></div>
   <article class="article" style="max-width:880px">
-    <div class="mascot m-blog" aria-hidden="true"><img decoding="async" width="512" height="512" src="/assets/img/mascots/faq.webp" alt="Qly 在思考你的问题"></div>
+    <div class="mascot m-blog" aria-hidden="true"><img decoding="async" width="512" height="512" src="https://assets.freeqrly.com/mascots/v1/faq.webp" alt="Qly 在思考你的问题"></div>
     <div class="kicker" style="text-align:center">实战笔记</div>
     <h1 style="text-align:center;max-width:640px;margin:0 auto">关于<span class="hl hl-honey">二维码</span>的笔记</h1>
     <p class="lede">来自工作室的短小实用指南——扫码、打印、故障排查，以及把免费码用到极致。</p>
     <div class="hub-grid">
-    <a class="hub-card" href="/zh/blog/bulk-qr-codes-guide/">
-      <div class="kicker">实战笔记</div>
-      <h2>一次性生成 100 个二维码：从表格到打印成品</h2>
-      <p>分两批、每批 50 个生成 100 个二维码。建好表格，粘贴或上传，一次下载一个 ZIP，试扫、打印——免费，不用注册，没有水印。</p>
-      <div class="d">2026-11-19</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/how-freeqrly-stays-free/">
-      <div class="kicker">实战笔记</div>
-      <h2>FreeQrly 为什么能一直免费——有什么猫腻吗？</h2>
-      <p>免费档靠 Pro 订阅养着：只需要超过 20 个动态码的一小部分用户，每月付 9 美元或每年付 90 美元，这笔钱用来付服务器和开发成本。</p>
-      <div class="d">2026-11-19</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-event-organizers-checklist/">
-      <div class="kicker">实战笔记</div>
-      <h2>活动主办方二维码全清单（活动前、活动中、活动后）</h2>
-      <p>这份清单覆盖活动主办方规划、打印、测试、执行和复用二维码的全部环节——开门之前、活动当天、最后一位客人离开之后。</p>
-      <div class="d">2026-11-19</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/share-wifi-with-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>用WiFi二维码分享密码</h2>
-      <p>客人一扫就联网——不用拼读密码，也不会输错。</p>
-      <div class="d">2026-10-28</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/bulk-qr-codes/">
-      <div class="kicker">实战笔记</div>
-      <h2>批量二维码，一个 ZIP 打包</h2>
-      <p>一次粘贴最多 50 条链接，一次下载 50 张可打印的二维码。</p>
-      <div class="d">2026-10-28</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/add-logo-to-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码中间加Logo</h2>
-      <p>Logo 稳居正中，码照样能扫——尺寸规则和能证明一切的测试。</p>
-      <div class="d">2026-10-28</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/how-to-scan-qr-code-on-phone/">
-      <div class="kicker">实战笔记</div>
-      <h2>手机上扫二维码</h2>
-      <p>iPhone 相机、控制中心、安卓相机和 Google Lens——不用装 App。</p>
-      <div class="d">2026-10-19</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/get-google-reviews-with-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>用二维码获得更多 Google 评价</h2>
-      <p>找到你的评价链接，印出二维码，放在满意顾客会驻足的地方。</p>
-      <div class="d">2026-10-19</div>
-    </a>
     <a class="hub-card" href="/zh/blog/scan-qr-code-online/">
       <div class="kicker">实战笔记</div>
       <h2>在线扫二维码</h2>
@@ -140,108 +98,6 @@
       <p>两分钟七个真管用的修复：尺寸、对比度、损坏、静区、死链和脏镜头。</p>
       <div class="d">2026-10-14</div>
     </a>
-    <a class="hub-card" href="/zh/blog/qr-code-troubleshooting-guide/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码故障排查指南</h2>
-      <p>二维码扫不出来？一个中心汇总全部十一种原因——尺寸、发糊、对比度、静区、Logo、破损、死链、光线和相机——每种都有修法。</p>
-      <div class="d">2026-11-03</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-laundromats/">
-      <div class="kicker">实战笔记</div>
-      <h2>自助洗衣店二维码：每台机器、每面墙、每张小票上放什么</h2>
-      <p>一家自助洗衣店大约需要八个二维码，每个码在一个地方只干一件事——给指定机器付款、报修这台机器、查营业时间、连 Wi-Fi、送洗烘服务、找丢失的袜子、攒忠诚奖励、出门时留个评价。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-car-washes/">
-      <div class="kicker">实战笔记</div>
-      <h2>洗车行二维码：会员、忠诚计划、扫码入场，以及经得起肥皂和雨水的招牌</h2>
-      <p>洗车行的二维码只做四件事中的一件：卖洗车套餐或会员、让车开进洗车通道或洗车位、记一次忠诚到访，或者把一次洗完的车变成一条评价或一次回头客。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-gyms/">
-      <div class="kicker">实战笔记</div>
-      <h2>健身房和健身工作室二维码：从第一次到店到 30 天挑战</h2>
-      <p>健身房不需要到处都贴二维码——只需要在会员站着不动、手里拿着手机的每个时刻放一个码：窗上的体验卡、前台的注册码、教室门口的约课码、约教练的码、器械上的码、30 天挑战码，还有出口处的带朋友来体验码。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-coworking-spaces/">
-      <div class="kicker">实战笔记</div>
-      <h2>共享办公空间二维码：撑起一整天的 10 个码</h2>
-      <p>一个共享办公空间大约需要十个二维码，每个码对应会员或访客一天里的一个时刻——进门、上网、订工位或会议室、取快递、参加活动，或者报修坏掉的打印机。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-breweries/">
-      <div class="kicker">实战笔记</div>
-      <h2>精酿酒吧二维码：客人真正会扫什么，从门口到家里的冰箱</h2>
-      <p>客人在任何有问题、手里又有手机的地方都应该能扫到二维码——今天上了什么酒、这杯酒里有什么、今晚有什么活动、餐车在卖什么、怎么把酒带回家。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-codes-for-food-trucks/">
-      <div class="kicker">实战笔记</div>
-      <h2>餐车二维码：餐车每天都在换地方——印好的码也得跟得上</h2>
-      <p>所有会变的东西都用动态二维码——今天的位置、今天的菜单、今天的价格；只有永远不变的东西才用静态码，比如你的官网首页。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-code-scam-safety-checklist/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码诈骗安全检查清单</h2>
-      <p>一份实用的检查清单，帮你在扫码前后识别假的或被篡改的二维码，以及如果你已经扫了坏码该怎么办。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-code-on-business-card/">
-      <div class="kicker">实战笔记</div>
-      <h2>名片上的二维码：版式、尺寸与链接目标</h2>
-      <p>在不挤占设计的情况下把二维码放在名片上：选对目标、按近距离扫码定尺寸，并且在下整批订单之前测试印好的卡片。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/pdf-file-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>PDF 文件二维码：托管它、链接它、不重印也能替换它</h2>
-      <p>打开 PDF 的二维码，只有在文件一直可访问、在手机上加载快、并且文件变化时可以替换的情况下才管用。以下是怎么托管、定尺寸和更新它。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-code-on-packaging-label/">
-      <div class="kicker">实战笔记</div>
-      <h2>包装标签上的二维码：空间、曲面与小尺寸规则</h2>
-      <p>包装二维码必须和强制信息共用一张小标签，经得起曲面和拿放，并且在货架距离上仍然能扫。以下是摆放和定尺寸的方法。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/video-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>视频二维码：链接视频，不用让人手输网址</h2>
-      <p>一份实用指南，讲视频二维码——什么时候直接链接到 YouTube 或 Vimeo，什么时候改用落地页，以及印刷前怎么测试码。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-code-event-ticket-entry/">
-      <div class="kicker">实战笔记</div>
-      <h2>活动门票二维码入场：一票一码，没有门口混乱</h2>
-      <p>一票一码入场是怎么运作的——发放唯一门票码、跑门口扫码、处理重复和重入，以及在弱 WiFi 下撑下去。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/pre-print-qr-code-checklist/">
-      <div class="kicker">实战笔记</div>
-      <h2>印前二维码检查清单：在印几千份之前先在真纸上测试</h2>
-      <p>一份一步一步的二维码印前检查清单——尺寸、静区、对比度、纠错、两部手机测试、光线、距离和材料打样。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/printable-table-card-template/">
-      <div class="kicker">实战笔记</div>
-      <h2>可打印桌卡模板：WiFi、评价与菜单卡</h2>
-      <p>三张免费的可打印桌卡，给你的咖啡馆或餐厅——扫码连 WiFi、扫码写评价，或者扫码看菜单——每张 105 × 148 mm，印好就能裁。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/printable-qr-code-cheat-sheet/">
-      <div class="kicker">实战笔记</div>
-      <h2>可打印二维码速查表：一页讲清尺寸、静区与对比度</h2>
-      <p>一份免费的一页可打印二维码速查表——按扫码距离的尺寸表、静区规则和对比度规则——设计成恰好装进一页 A4 纸。</p>
-      <div class="d">2026-11-04</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/printable-review-card-template/">
-      <div class="kicker">实战笔记</div>
-      <h2>可打印评价卡模板：名片尺寸，一页 8 张</h2>
-      <p>一份免费的可打印评价请求卡模板，名片尺寸（85 × 55 mm），一页 A4 纸印 8 张——给每个满意的顾客递一张，让他们扫码写评价。</p>
-      <div class="d">2026-11-04</div>
-    </a>
     <a class="hub-card" href="/zh/blog/qr-code-print-size-guide/">
       <div class="kicker">实战笔记</div>
       <h2>二维码打印尺寸指南</h2>
@@ -272,74 +128,25 @@
       <p>一个永久免费，另一个是把你自己的码租给你。你真正需要哪个。</p>
       <div class="d">2026-10-13</div>
     </a>
-    <a class="hub-card" href="/zh/blog/best-free-qr-code-generators/">
-      <div class="kicker">实战笔记</div>
-      <h2>最佳免费二维码生成器，老实对比</h2>
-      <p>5 款免费二维码生成器对比：FreeQrly、QRCode Monkey、QR Tiger、QR Code Generator、ME-QR。免费档、水印、限制条件，分别适合谁。</p>
-      <div class="d">2026-10-17</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/make-qr-code-in-canva-excel-word/">
-      <div class="kicker">实战笔记</div>
-      <h2>在 Canva、Excel 和 Word 里用二维码</h2>
-      <p>Canva、Excel 和 Word 都没有内置二维码工具。在 FreeQrly 里做码（免费、无需注册），下载 PNG，放到你的设计或文档里。</p>
-      <div class="d">2026-10-17</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/qr-code-vs-barcode/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码 vs 条形码</h2>
-      <p>二维码 vs 条形码：各自能装什么、能装多少、什么时候用哪个。条形码用于结账，二维码用于链接、菜单和 WiFi。</p>
-      <div class="d">2026-10-17</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/why-is-my-qr-code-blurry/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码为什么模糊了？</h2>
-      <p>模糊的二维码扫不出来？5 个常见原因——低分辨率导出、尺寸不对、JPEG 压缩、拉伸变形、打印问题——以及各自的修复方法。</p>
-      <div class="d">2026-10-17</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/dynamic-qr-code-statistics/">
-      <div class="kicker">实战笔记</div>
-      <h2>动态二维码统计能告诉你什么</h2>
-      <p>动态二维码统计：总扫码与独立扫码，按日、国家、城市、设备和系统划分——随你的码免费提供。以及 FreeQrly 从不追踪什么。</p>
-      <div class="d">2026-10-16</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/how-to-create-a-dynamic-qr-code/">
-      <div class="kicker">实战笔记</div>
-      <h2>怎么创建动态二维码</h2>
-      <p>免费创建动态二维码：登录、选类型、美化、打印。之后改指向不用重印——20 个免费码，目前不限量。</p>
-      <div class="d">2026-10-16</div>
-    </a>
-    <a class="hub-card" href="/zh/blog/how-to-edit-a-qr-code-after-printing/">
-      <div class="kicker">实战笔记</div>
-      <h2>二维码印出来之后再改</h2>
-      <p>印错链接了？免费修复，不用重印。在控制台里改动态码的指向、类型或样式——印好的码即时更新。</p>
-      <div class="d">2026-10-16</div>
-    </a>
     </div>
     <p style="text-align:center;margin-top:10px"><a class="btn" href="/zh/#studio" style="text-decoration:none">生成二维码 &rarr;</a></p>
   </article>
 <footer>
-    <div class="fcta">
-      <img loading="lazy" decoding="async" width="160" height="160" src="/assets/img/mascots/scanner.webp" alt="">
-      <div class="fctaText">
-        <h3>动态码不限量 — 限时活动</h3>
-        <p>免费登录，想建多少建多少。每个码印后可改，永不过期。</p>
-      </div>
-      <a class="fctaBtn" href="/zh/login/">免费开始</a>
-    </div>
-    <div class="fmain">
-      <div class="fbrand">
-        <a class="fbrandName" href="/zh/" style="text-decoration:none">Free<em>Qrly</em></a>
-        <p class="ftag">在浏览器里做漂亮的二维码，静态码永不过期。</p>
-        <div class="fmade">静态码全程在你的浏览器里生成。</div>
-      </div>
-      <div class="fcol"><h4>产品</h4><a href="/zh/">二维码生成器</a><a href="/zh/batch-qr-code/">批量二维码</a><a href="/zh/qr-code-with-logo/">带 Logo 二维码</a><a href="/zh/scan/">扫码工具</a><a href="/zh/barcode-generator/">条形码生成器</a></div>
-      <div class="fcol"><h4>资源</h4><a href="/zh/blog/">博客</a><a href="/zh/developers/">开发者 · API 与 MCP</a><a href="/zh/blog/qr-code-print-size-guide/">打印尺寸指南</a><a href="/zh/#faq">常见问题</a></div>
-      <div class="fcol"><h4>公司</h4><a href="/zh/about/">关于</a><a href="mailto:hello@freeqrly.com">联系我们</a></div>
-      <div class="fcol"><h4>法律</h4><a href="/zh/privacy/">隐私政策</a><a href="/zh/terms/">服务条款</a></div>
-    </div>
-    <div class="fbottom"><span>© 2026 FreeQrly</span><a href="mailto:hello@freeqrly.com">hello@freeqrly.com</a></div>
+    <div class="mascot m-foot" aria-hidden="true"><img loading="lazy" decoding="async" width="512" height="512" src="https://assets.freeqrly.com/mascots/v1/home-welcome.webp" alt="大象 Qly 在挥手打招呼"></div>
+    <p class="fline">在你的浏览器里生成。</p>
+    <p class="flinks"><a href="/zh/google-form-qr-code/">谷歌表单二维码</a><a href="/zh/wifi-qr-code/">WiFi 二维码</a><a href="/zh/vcard-qr-code/">vCard 二维码</a><a href="/zh/batch-qr-code/">批量二维码</a></p>
+    <p class="flinks"><a href="/zh/business-card-qr-code/">名片二维码</a><a href="/zh/google-review-qr-code/">谷歌评价二维码</a><a href="/zh/qr-code-with-logo/">带 Logo 的二维码</a><a href="/zh/wedding-qr-code/">婚礼二维码</a><a href="/zh/instagram-qr-code/">Instagram 二维码</a></p>
+    <p class="flinks"><a href="/zh/scan/">扫码器</a><a href="/zh/blog/">实战笔记</a><a href="/zh/about/">关于 FreeQrly</a><a href="/zh/developers/">给智能体的 API 与 MCP</a></p>
+    <p class="fmeta">© 2026 FreeQrly</p>
   </footer>
 </div>
-
+<script>
+(function(){
+  const root=document.documentElement;
+  const set=d=>{d?root.setAttribute("data-theme","dark"):root.removeAttribute("data-theme");localStorage.setItem("freeqrly-theme",d?"dark":"light")};
+  set(localStorage.getItem("freeqrly-theme")==="dark"||(!localStorage.getItem("freeqrly-theme")&&matchMedia("(prefers-color-scheme: dark)").matches));
+  document.getElementById("themeBtn").onclick=()=>set(root.getAttribute("data-theme")!=="dark");
+})();
+</script>
 </body>
 </html>

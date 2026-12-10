@@ -5221,7 +5221,9 @@ def build(p, all_posts=None):
   ]
 }}
 </script>
-{howto_json}</head>
+{howto_json}<!-- pvuv site analytics -->
+<script defer src="https://www.pvuv.ai/f.js" data-site="ZjFeCENc" data-api="https://in.pvuv.ai"></script>
+</head>
 <body>
 <div class="wrap">
 {HEADER}
