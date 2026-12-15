@@ -37,7 +37,7 @@ API Tokens — the user does this, never the agent). Five more tools appear:
 
 | tool | arguments | notes |
 |---|---|---|
-| `dynamic_qr_create` | `type`, `payload` (required) | editable after printing; free quota 8/account |
+| `dynamic_qr_create` | `type`, `payload` (required) | editable after printing; 20 free; unlimited during the current limited-time promotion |
 | `dynamic_qr_list` | — | codes with scan counts + quota usage |
 | `dynamic_qr_update` | `code`, `type`, `payload` (required) | printed QRs serve the new content instantly |
 | `dynamic_qr_delete` | `code` (required) | frees one quota slot |
