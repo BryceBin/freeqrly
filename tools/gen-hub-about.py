@@ -78,6 +78,15 @@ hub = f'''<!DOCTYPE html>
 <meta name="description" content="Practical QR code guides: how to scan, print sizes, troubleshooting, restaurant playbooks, and why free codes don't have to expire.">
 <link rel="canonical" href="https://freeqrly.com/blog/">
 <link rel="alternate" hreflang="en" href="https://freeqrly.com/blog/">
+<link rel="alternate" hreflang="zh" href="https://freeqrly.com/zh/blog/">
+<link rel="alternate" hreflang="es" href="https://freeqrly.com/es/blog/">
+<link rel="alternate" hreflang="hi" href="https://freeqrly.com/hi/blog/">
+<link rel="alternate" hreflang="ar" href="https://freeqrly.com/ar/blog/">
+<link rel="alternate" hreflang="pt" href="https://freeqrly.com/pt/blog/">
+<link rel="alternate" hreflang="fr" href="https://freeqrly.com/fr/blog/">
+<link rel="alternate" hreflang="ru" href="https://freeqrly.com/ru/blog/">
+<link rel="alternate" hreflang="de" href="https://freeqrly.com/de/blog/">
+<link rel="alternate" hreflang="ja" href="https://freeqrly.com/ja/blog/">
 <link rel="alternate" hreflang="x-default" href="https://freeqrly.com/blog/">
 <meta property="og:title" content="Field Notes — QR Code Guides & Tips | FreeQrly">
 <meta property="og:description" content="Practical QR code guides from the FreeQrly studio.">
@@ -135,6 +144,15 @@ about = f'''<!DOCTYPE html>
 <meta name="description" content="FreeQrly is a free QR code generator that runs 100% in your browser. No sign-up, no tracking, no expiry. Learn what it is and how it works.">
 <link rel="canonical" href="https://freeqrly.com/about/">
 <link rel="alternate" hreflang="en" href="https://freeqrly.com/about/">
+<link rel="alternate" hreflang="zh" href="https://freeqrly.com/zh/about/">
+<link rel="alternate" hreflang="es" href="https://freeqrly.com/es/about/">
+<link rel="alternate" hreflang="hi" href="https://freeqrly.com/hi/about/">
+<link rel="alternate" hreflang="ar" href="https://freeqrly.com/ar/about/">
+<link rel="alternate" hreflang="pt" href="https://freeqrly.com/pt/about/">
+<link rel="alternate" hreflang="fr" href="https://freeqrly.com/fr/about/">
+<link rel="alternate" hreflang="ru" href="https://freeqrly.com/ru/about/">
+<link rel="alternate" hreflang="de" href="https://freeqrly.com/de/about/">
+<link rel="alternate" hreflang="ja" href="https://freeqrly.com/ja/about/">
 <link rel="alternate" hreflang="x-default" href="https://freeqrly.com/about/">
 <meta property="og:title" content="About FreeQrly">
 <meta property="og:description" content="A free QR code generator that runs 100% in your browser. No sign-up, no tracking, no expiry.">
